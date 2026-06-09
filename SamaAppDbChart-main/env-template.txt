@@ -1,0 +1,18 @@
+# Backend Environment Configuration for AWS RDS
+
+# Database Configuration (AWS RDS)
+DB_USER=postgres
+DB_PASSWORD=your_rds_password_here
+DB_NAME=unity_analytics
+DB_HOST=your-rds-endpoint.amazonaws.com
+DB_PORT=5432
+
+# Application Configuration
+NODE_ENV=production
+PORT=3000
+
+# JWT Configuration
+JWT_SECRET=your_super_secure_jwt_secret_key_here
+
+# Example RDS endpoint format:
+# DB_HOST=sama-db.cluster-abc123def456.us-east-1.rds.amazonaws.com 
